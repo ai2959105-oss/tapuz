@@ -1,0 +1,29 @@
+node_modules/
+dist/
+dist-electron/
+dist-renderer/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.env
+.env.*
+
+# External binaries (yt-dlp, ffmpeg, ffprobe, deno, whisper) are large — download them per bin/README.md
+bin/*.exe
+bin/*.dll
+bin/*.zip
+bin/models/
+
+# Heebo TTFs for burning subtitles (download per bin/README.md)
+bin/fonts/*.ttf
+
+# electron-builder artifacts
+*.blockmap
+builder-debug.yml
+
+# Local Claude Code state
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
